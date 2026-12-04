@@ -1,0 +1,6 @@
+{
+  "name": "Sakshi — GitHub README Studio",
+  "description": "Editorial GitHub profile README generator and live previewer for Sakshi, AI Engineer and Full-Stack Software Engineer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
